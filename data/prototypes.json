@@ -1,0 +1,730 @@
+[
+  {
+    "id": 0,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2822,
+    "axon_length": 1.5972,
+    "base_firing_rate": 4.3071
+  },
+  {
+    "id": 1,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0783,
+    "axon_length": 2.9391,
+    "base_firing_rate": 3.8296
+  },
+  {
+    "id": 2,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.0884,
+    "axon_length": 1.626,
+    "base_firing_rate": 1.9169
+  },
+  {
+    "id": 3,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2432,
+    "axon_length": 2.5569,
+    "base_firing_rate": 2.2727
+  },
+  {
+    "id": 4,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2164,
+    "axon_length": 0.6595,
+    "base_firing_rate": 4.1554
+  },
+  {
+    "id": 5,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.2774,
+    "axon_length": 1.3863,
+    "base_firing_rate": 4.8564
+  },
+  {
+    "id": 6,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2835,
+    "axon_length": 0.9866,
+    "base_firing_rate": 2.3869
+  },
+  {
+    "id": 7,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.0963,
+    "axon_length": 2.2076,
+    "base_firing_rate": 3.7493
+  },
+  {
+    "id": 8,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1477,
+    "axon_length": 1.4261,
+    "base_firing_rate": 2.4008
+  },
+  {
+    "id": 9,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.089,
+    "axon_length": 1.6893,
+    "base_firing_rate": 1.2119
+  },
+  {
+    "id": 10,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1811,
+    "axon_length": 2.5817,
+    "base_firing_rate": 3.5313
+  },
+  {
+    "id": 11,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2997,
+    "axon_length": 2.5119,
+    "base_firing_rate": 1.9986
+  },
+  {
+    "id": 12,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2547,
+    "axon_length": 0.8494,
+    "base_firing_rate": 1.0796
+  },
+  {
+    "id": 13,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2861,
+    "axon_length": 2.1621,
+    "base_firing_rate": 3.5553
+  },
+  {
+    "id": 14,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1877,
+    "axon_length": 1.9219,
+    "base_firing_rate": 0.785
+  },
+  {
+    "id": 15,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2505,
+    "axon_length": 1.6777,
+    "base_firing_rate": 2.8697
+  },
+  {
+    "id": 16,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2404,
+    "axon_length": 1.8839,
+    "base_firing_rate": 2.8401
+  },
+  {
+    "id": 17,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0592,
+    "axon_length": 1.5918,
+    "base_firing_rate": 1.1515
+  },
+  {
+    "id": 18,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.306,
+    "axon_length": 1.0848,
+    "base_firing_rate": 0.3857
+  },
+  {
+    "id": 19,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1381,
+    "axon_length": 2.1548,
+    "base_firing_rate": 2.8295
+  },
+  {
+    "id": 20,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2493,
+    "axon_length": 1.516,
+    "base_firing_rate": 4.0887
+  },
+  {
+    "id": 21,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0568,
+    "axon_length": 0.7251,
+    "base_firing_rate": 3.6396
+  },
+  {
+    "id": 22,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0984,
+    "axon_length": 1.7526,
+    "base_firing_rate": 0.8463
+  },
+  {
+    "id": 23,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1838,
+    "axon_length": 1.4526,
+    "base_firing_rate": 1.5774
+  },
+  {
+    "id": 24,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1585,
+    "axon_length": 0.7191,
+    "base_firing_rate": 0.6782
+  },
+  {
+    "id": 25,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.3226,
+    "axon_length": 2.2493,
+    "base_firing_rate": 1.4028
+  },
+  {
+    "id": 26,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2836,
+    "axon_length": 2.2922,
+    "base_firing_rate": 2.3019
+  },
+  {
+    "id": 27,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0789,
+    "axon_length": 2.7565,
+    "base_firing_rate": 2.3333
+  },
+  {
+    "id": 28,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1418,
+    "axon_length": 1.948,
+    "base_firing_rate": 0.9662
+  },
+  {
+    "id": 29,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2776,
+    "axon_length": 2.2987,
+    "base_firing_rate": 2.2173
+  },
+  {
+    "id": 30,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2252,
+    "axon_length": 2.1246,
+    "base_firing_rate": 0.5138
+  },
+  {
+    "id": 31,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0625,
+    "axon_length": 1.735,
+    "base_firing_rate": 1.7163
+  },
+  {
+    "id": 32,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.081,
+    "axon_length": 1.9691,
+    "base_firing_rate": 0.9359
+  },
+  {
+    "id": 33,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2243,
+    "axon_length": 1.3672,
+    "base_firing_rate": 2.9955
+  },
+  {
+    "id": 34,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3376,
+    "axon_length": 1.7058,
+    "base_firing_rate": 3.9354
+  },
+  {
+    "id": 35,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.196,
+    "axon_length": 1.7268,
+    "base_firing_rate": 4.6953
+  },
+  {
+    "id": 36,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.192,
+    "axon_length": 1.1674,
+    "base_firing_rate": 1.7247
+  },
+  {
+    "id": 37,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1817,
+    "axon_length": 0.554,
+    "base_firing_rate": 4.1488
+  },
+  {
+    "id": 38,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0921,
+    "axon_length": 1.8851,
+    "base_firing_rate": 0.632
+  },
+  {
+    "id": 39,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1344,
+    "axon_length": 2.1486,
+    "base_firing_rate": 3.6623
+  },
+  {
+    "id": 40,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0823,
+    "axon_length": 2.79,
+    "base_firing_rate": 1.228
+  },
+  {
+    "id": 41,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.2165,
+    "axon_length": 1.4273,
+    "base_firing_rate": 4.166
+  },
+  {
+    "id": 42,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1451,
+    "axon_length": 2.8822,
+    "base_firing_rate": 1.5255
+  },
+  {
+    "id": 43,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1268,
+    "axon_length": 2.8401,
+    "base_firing_rate": 0.9066
+  },
+  {
+    "id": 44,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1805,
+    "axon_length": 2.9809,
+    "base_firing_rate": 4.4692
+  },
+  {
+    "id": 45,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3172,
+    "axon_length": 2.7336,
+    "base_firing_rate": 2.6424
+  },
+  {
+    "id": 46,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2816,
+    "axon_length": 2.1542,
+    "base_firing_rate": 1.9309
+  },
+  {
+    "id": 47,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.274,
+    "axon_length": 1.1562,
+    "base_firing_rate": 4.6904
+  },
+  {
+    "id": 48,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0868,
+    "axon_length": 2.5778,
+    "base_firing_rate": 0.8511
+  },
+  {
+    "id": 49,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2298,
+    "axon_length": 2.6864,
+    "base_firing_rate": 1.0625
+  },
+  {
+    "id": 50,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2832,
+    "axon_length": 2.9296,
+    "base_firing_rate": 2.5536
+  },
+  {
+    "id": 51,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0542,
+    "axon_length": 1.0741,
+    "base_firing_rate": 0.7459
+  },
+  {
+    "id": 52,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0865,
+    "axon_length": 1.7658,
+    "base_firing_rate": 3.5019
+  },
+  {
+    "id": 53,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1099,
+    "axon_length": 2.5103,
+    "base_firing_rate": 3.6055
+  },
+  {
+    "id": 54,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0893,
+    "axon_length": 0.8094,
+    "base_firing_rate": 4.6451
+  },
+  {
+    "id": 55,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1403,
+    "axon_length": 1.7215,
+    "base_firing_rate": 3.348
+  },
+  {
+    "id": 56,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1359,
+    "axon_length": 2.812,
+    "base_firing_rate": 0.2218
+  },
+  {
+    "id": 57,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2402,
+    "axon_length": 0.7647,
+    "base_firing_rate": 0.7877
+  },
+  {
+    "id": 58,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.3399,
+    "axon_length": 1.9901,
+    "base_firing_rate": 4.6718
+  },
+  {
+    "id": 59,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1902,
+    "axon_length": 2.4619,
+    "base_firing_rate": 0.1874
+  },
+  {
+    "id": 60,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2988,
+    "axon_length": 2.492,
+    "base_firing_rate": 1.2399
+  },
+  {
+    "id": 61,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2318,
+    "axon_length": 2.6693,
+    "base_firing_rate": 3.0552
+  },
+  {
+    "id": 62,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1623,
+    "axon_length": 1.5647,
+    "base_firing_rate": 3.2945
+  },
+  {
+    "id": 63,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1862,
+    "axon_length": 1.1196,
+    "base_firing_rate": 1.2596
+  },
+  {
+    "id": 64,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.295,
+    "axon_length": 0.7632,
+    "base_firing_rate": 0.4261
+  },
+  {
+    "id": 65,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0939,
+    "axon_length": 2.5617,
+    "base_firing_rate": 1.6206
+  },
+  {
+    "id": 66,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3263,
+    "axon_length": 0.9138,
+    "base_firing_rate": 1.4951
+  },
+  {
+    "id": 67,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0846,
+    "axon_length": 0.5529,
+    "base_firing_rate": 0.3714
+  },
+  {
+    "id": 68,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.066,
+    "axon_length": 1.9779,
+    "base_firing_rate": 3.4355
+  },
+  {
+    "id": 69,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1454,
+    "axon_length": 1.7613,
+    "base_firing_rate": 4.3875
+  },
+  {
+    "id": 70,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.063,
+    "axon_length": 0.9537,
+    "base_firing_rate": 1.26
+  },
+  {
+    "id": 71,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2214,
+    "axon_length": 1.5407,
+    "base_firing_rate": 0.3413
+  },
+  {
+    "id": 72,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2071,
+    "axon_length": 0.7542,
+    "base_firing_rate": 4.1839
+  },
+  {
+    "id": 73,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.3275,
+    "axon_length": 0.7478,
+    "base_firing_rate": 4.2335
+  },
+  {
+    "id": 74,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3439,
+    "axon_length": 2.5051,
+    "base_firing_rate": 3.9194
+  },
+  {
+    "id": 75,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2837,
+    "axon_length": 0.8364,
+    "base_firing_rate": 2.7267
+  },
+  {
+    "id": 76,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3073,
+    "axon_length": 1.657,
+    "base_firing_rate": 1.9869
+  },
+  {
+    "id": 77,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1299,
+    "axon_length": 0.8494,
+    "base_firing_rate": 2.4416
+  },
+  {
+    "id": 78,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1198,
+    "axon_length": 1.4188,
+    "base_firing_rate": 1.8953
+  },
+  {
+    "id": 79,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1638,
+    "axon_length": 2.2144,
+    "base_firing_rate": 1.5547
+  },
+  {
+    "id": 80,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3249,
+    "axon_length": 1.7023,
+    "base_firing_rate": 1.709
+  },
+  {
+    "id": 81,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3046,
+    "axon_length": 2.1315,
+    "base_firing_rate": 4.0415
+  },
+  {
+    "id": 82,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2399,
+    "axon_length": 1.2204,
+    "base_firing_rate": 3.701
+  },
+  {
+    "id": 83,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2584,
+    "axon_length": 2.6518,
+    "base_firing_rate": 0.7473
+  },
+  {
+    "id": 84,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.0785,
+    "axon_length": 2.3143,
+    "base_firing_rate": 0.514
+  },
+  {
+    "id": 85,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0912,
+    "axon_length": 2.8972,
+    "base_firing_rate": 4.0243
+  },
+  {
+    "id": 86,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2848,
+    "axon_length": 2.4878,
+    "base_firing_rate": 4.7355
+  },
+  {
+    "id": 87,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.227,
+    "axon_length": 0.7376,
+    "base_firing_rate": 3.1192
+  },
+  {
+    "id": 88,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2195,
+    "axon_length": 1.9311,
+    "base_firing_rate": 2.3833
+  },
+  {
+    "id": 89,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2792,
+    "axon_length": 2.4981,
+    "base_firing_rate": 2.5116
+  },
+  {
+    "id": 90,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3294,
+    "axon_length": 0.7993,
+    "base_firing_rate": 0.6738
+  },
+  {
+    "id": 91,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2474,
+    "axon_length": 1.5465,
+    "base_firing_rate": 3.8942
+  },
+  {
+    "id": 92,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1501,
+    "axon_length": 2.7459,
+    "base_firing_rate": 3.8364
+  },
+  {
+    "id": 93,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1593,
+    "axon_length": 1.2861,
+    "base_firing_rate": 0.8723
+  },
+  {
+    "id": 94,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.3308,
+    "axon_length": 1.5948,
+    "base_firing_rate": 1.9783
+  },
+  {
+    "id": 95,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2159,
+    "axon_length": 2.8403,
+    "base_firing_rate": 3.9235
+  },
+  {
+    "id": 96,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.1629,
+    "axon_length": 2.9666,
+    "base_firing_rate": 3.617
+  },
+  {
+    "id": 97,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0855,
+    "axon_length": 2.6263,
+    "base_firing_rate": 3.2217
+  },
+  {
+    "id": 98,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2265,
+    "axon_length": 2.2152,
+    "base_firing_rate": 0.1603
+  },
+  {
+    "id": 99,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.2976,
+    "axon_length": 1.2384,
+    "base_firing_rate": 2.3469
+  },
+  {
+    "id": 100,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.1406,
+    "axon_length": 2.7961,
+    "base_firing_rate": 3.9283
+  },
+  {
+    "id": 101,
+    "cell_type": "inhibitory",
+    "arbor_radius": 0.3491,
+    "axon_length": 2.698,
+    "base_firing_rate": 1.4912
+  },
+  {
+    "id": 102,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0819,
+    "axon_length": 2.9978,
+    "base_firing_rate": 3.3619
+  },
+  {
+    "id": 103,
+    "cell_type": "excitatory",
+    "arbor_radius": 0.0771,
+    "axon_length": 2.7426,
+    "base_firing_rate": 0.2421
+  }
+]

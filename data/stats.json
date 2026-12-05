@@ -1,0 +1,12 @@
+{
+  "prototype_count": 104,
+  "replication_blocks": 200000,
+  "estimated_representations": 20800000,
+  "sample_neurons_in_file": 20000,
+  "note": "Representation count is 104 hand-checked neurons replicated about 200000 times to reach about 20 million representations. Sample file holds 20000 synthetic points for browser performance. Artistic representation only, not a scientific simulation.",
+  "sources": [
+    "H01, Lichtman Lab (Harvard) and Google Connectomics: https://h01-release.storage.googleapis.com/landing.html",
+    "Shapson-Coe et al., Science 2024 (CC BY 4.0): https://www.science.org/doi/10.1126/science.adk4858",
+    "Brain surface: FreeSurfer sample subject (Massachusetts General Hospital) via NiiVue demo images: https://github.com/niivue/niivue-demo-images"
+  ]
+}

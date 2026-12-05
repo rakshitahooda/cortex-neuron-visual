@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cortex Neuron Visual</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>Cortex Neuron Visual</h1>
+    <p class="tagline">An artistic brain surface with neuron points and spike flashes. Not a scientific simulation.</p>
+  </div>
+  <div class="badge">20.8M representations estimated from 104 prototypes</div>
+</header>
+
+<main>
+  <section class="stage panel">
+    <div id="canvas-wrap"></div>
+    <div class="controls">
+      <label>Visible neurons <span id="count-label">20000</span>
+        <input id="count" type="range" min="1000" max="20000" step="1000" value="20000" />
+      </label>
+      <label class="check"><input id="show-surface" type="checkbox" checked /> Brain surface</label>
+      <label class="check"><input id="show-spikes" type="checkbox" checked /> Spike flashes</label>
+      <button id="pause" type="button">Pause spikes</button>
+      <button id="rotate-toggle" type="button">Pause rotation</button>
+    </div>
+    <p class="hint">Drag to orbit. Scroll to zoom. Yellow points are spike pulses for this step.</p>
+  </section>
+
+  <aside class="panel info">
+    <h2>How it works</h2>
+    <ol>
+      <li>A brain-like ellipsoid shell stands in for the cortex surface.</li>
+      <li>104 synthetic prototype records are created in Python.</li>
+      <li>Prototypes are replicated across the shell for the sample points.</li>
+      <li>Each animation step lights a small fraction of points as spikes.</li>
+    </ol>
+    <h3>Data and limits</h3>
+    <p>The shape idea is inspired by public MRI brain surfaces. The cell idea is inspired by the H01 release, which lists 104 proofread cells. This demo uses synthetic prototypes only. It does not load H01 meshes and it does not claim biological accuracy.</p>
+    <h3>Sources</h3>
+    <ul>
+      <li>H01, Lichtman Lab (Harvard) and Google Connectomics: <a href="https://h01-release.storage.googleapis.com/landing.html">h01-release.storage.googleapis.com</a> (104 proofread, hand-checked neurons)</li>
+      <li>Shapson-Coe et al., Science 2024 (CC BY 4.0): <a href="https://www.science.org/doi/10.1126/science.adk4858">Science 384, eadk4858</a></li>
+      <li>Brain surface: FreeSurfer sample subject via NiiVue demo images: <a href="https://github.com/niivue/niivue-demo-images">github.com/niivue/niivue-demo-images</a></li>
+    </ul>
+    <h3>AI agent lesson</h3>
+    <p>Modern agents can write features quickly, but architecture, purpose and human checks still need clear steering. This project was built with a detailed spec and human reviewed checks.</p>
+  </aside>
+</main>
+<footer>Built as an original portfolio prototype. Artistic representation only.</footer>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
