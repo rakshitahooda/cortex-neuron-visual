@@ -1,5 +1,7 @@
 # Cortex Neuron Visual
 
+[![Checks](https://github.com/rakshitahooda/cortex-neuron-visual/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/rakshitahooda/cortex-neuron-visual/actions/workflows/checks.yml)
+
 An original portfolio prototype that shows a brain-like cortex surface
 with neuron points and animated spike flashes.
 
