@@ -18,8 +18,9 @@ does not reproduce that work and it does not model biology.
 - 104 proofread (hand-checked) neurons replicated about 200,000 times
   to reach about 20 million representations
 - Yellow spike flashes along reconstructed axons
-- AI agents for coding with detailed architecture steering
-- Open source tools
+- Browser rendering: Three.js 0.160.0 (pinned import map) with OrbitControls and vanilla JavaScript
+- Data generation: Python with NumPy; prototype module works with or without NumPy installed
+- No H01 or NiiVue assets are bundled or loaded; the surface is a procedural shell only
 
 ## What you see
 
