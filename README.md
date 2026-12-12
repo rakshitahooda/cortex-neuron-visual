@@ -120,6 +120,22 @@ http://localhost:8000/web/
 Note: the app fetches ../data/sample_neurons.json, so serve from the
 project root instead of opening index.html by double click.
 
+## Run on macOS/Linux
+
+From the project folder:
+
+```sh
+python3 --version
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python generate_data.py
+python -m pytest tests -v
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000/web/`. As on Windows, serve from the project root instead of opening `index.html` by double click, because the app fetches `../data/sample_neurons.json`.
+
 ## Run the demo video script
 
 ```powershell
